@@ -1,0 +1,155 @@
+/* Global */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #121212;
+  color: #f0f0f0;
+  line-height: 1.6;
+}
+
+h1, h2, h3 {
+  margin-bottom: 15px;
+}
+
+/* Header */
+header {
+  background: linear-gradient(90deg, #6a11cb, #2575fc);
+  padding: 20px;
+  text-align: center;
+}
+
+header h1 {
+  margin-bottom: 10px;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+}
+
+nav a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+/* Sections */
+section {
+  padding: 40px 20px;
+}
+
+#my img {
+  border-radius: 10px;
+  margin: 20px 0;
+}
+
+/* Projects */
+.projects-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.card {
+  background: #1e1e1e;
+  border-radius: 10px;
+  padding: 20px;
+  flex: 1 1 calc(33% - 20px);
+  min-width: 250px;
+  border: 1px solid #333;
+}
+
+.card h3 {
+  color: #6a11cb;
+}
+
+.card a {
+  display: inline-block;
+  margin-top: 10px;
+  color: #2575fc;
+  text-decoration: none;
+}
+
+/* Contact Section */
+.info-card, .form-card {
+  background: #1e1e1e;
+  padding: 20px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+}
+
+input, textarea, select, button {
+  display: block;
+  width: 100%;
+  margin-top: 5px;
+  margin-bottom: 15px;
+  padding: 10px;
+  border-radius: 5px;
+  border: none;
+}
+
+/* Read-only style */
+input[readonly] {
+  background: #333;
+  color: #bbb;
+  cursor: not-allowed;
+}
+
+/* Validation states */
+input:invalid {
+  border: 2px solid red;
+}
+
+input:valid {
+  border: 2px solid green;
+}
+
+/* Button */
+button {
+  background: #2575fc;
+  color: white;
+  cursor: pointer;
+  border: none;
+}
+
+button:hover {
+  background: #6a11cb;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 15px;
+  background: #1e1e1e;
+  margin-top: 20px;
+}
+
+/* Focus state for accessibility */
+input:focus, textarea:focus, select:focus, button:focus {
+  outline: 3px solid #2575fc;
+  box-shadow: 0 0 5px #6a11cb;
+}
+
+fieldset {
+  border: none;
+  margin: 10px 0;
+  padding: 0;
+}
+
+fieldset label {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px; /* small space between radio button and label */
+  margin-right: 15px; /* space between options */
+}

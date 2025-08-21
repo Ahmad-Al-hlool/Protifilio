@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ahmad Ali Al-Hloul | Portfolio</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <h1>Ahmad Ali Al-Hloul</h1>
+    <nav>
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- About Section -->
+    <section id="about">
+      <h2>About Me</h2>
+      <img src="profile.jpg" alt="Portrait of Ahmad Ali Al-Hloul" width="250" height="350">
+      <p>I am a passionate computing and smart devices graduate from Tafila Technical University.
+      I enjoy web development, game design, and using technology to create innovative solutions.
+      My graduation project, <strong>Journey Through Jordan</strong>, was built with Unity and Blender
+      to showcase Jordan’s cultural heritage through an interactive game experience.</p>
+      <p><a href="https://www.linkedin.com/in/ahmad-al-hloul-2a0769241" target="_blank" rel="noopener">Connect with me on LinkedIn</a></p>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects">
+      <h2>Projects</h2>
+      <div class="projects-grid">
+        <div class="card">
+          <h3>Journey Through Jordan</h3>
+          <p>A Unity-based game that highlights Jordan’s historical and cultural landmarks through a Subway Surfer-inspired experience.</p>
+          <a href="#">View Project</a>
+        </div>
+        <div class="card">
+          <h3>Portfolio Website</h3>
+          <p>This responsive portfolio website showcasing my skills in HTML5, CSS3, and accessibility best practices.</p>
+          <a href="#">View Project</a>
+        </div>
+        <div class="card">
+          <h3>Placeholder Project</h3>
+          <p>Future project coming soon. Stay tuned for more updates on my development journey.</p>
+          <a href="#">View Project</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+      <h2>Get In Touch</h2>
+
+      <!-- My Info -->
+      <div class="info-card">
+        <h3>My Info</h3>
+        <label>Email:</label>
+        <input type="email" value="ahmedalii201@outlook.com" readonly>
+        <label>Phone:</label>
+        <input type="tel" value="0778703849" readonly>
+        <label>Portfolio URL:</label>
+        <input type="url" value="https://www.linkedin.com/in/ahmad-al-hloul-2a0769241" readonly>
+      </div>
+
+      <!-- Contact Form -->
+      <div class="form-card">
+        <h3>Contact Me</h3>
+        <form>
+          <label for="datetime">Meeting Time:</label>
+          <input type="datetime-local" id="datetime" name="datetime">
+
+          <label for="file">Upload File:</label>
+          <input type="file" id="file" name="file">
+
+          <label for="topic">Topic:</label>
+          <select id="topic" name="topic">
+            <option value="general">General Inquiry</option>
+            <option value="project">Project Collaboration</option>
+            <option value="job">Job Opportunity</option>
+          </select>
+
+          <fieldset>
+            <legend>Preferred Contact Method</legend>
+            <label><input type="radio" name="contact_method" value="email"> Email</label>
+            <label><input type="radio" name="contact_method" value="phone"> Phone</label>
+          </fieldset>
+
+          <label for="skills">Your Skills:</label>
+          <input list="skills-list" id="skills" name="skills">
+          <datalist id="skills-list">
+            <option value="HTML">
+            <option value="CSS">
+            <option value="JavaScript">
+            <option value="Unity">
+            <option value="Blender">
+          </datalist>
+
+          <label for="message">Message:</label>
+          <textarea id="message" name="message" required></textarea>
+
+          <label for="range">Satisfaction Level:</label>
+          <input type="range" id="range" name="range" min="0" max="10" step="1" value="5" oninput="output.value = this.value">
+          <output id="output">5</output>
+
+          <button type="submit">Send</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 Ahmad Ali Al-Hloul</p>
+  </footer>
+</body>
+</html>
